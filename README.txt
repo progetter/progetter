@@ -1,0 +1,1 @@
+Place your profile picture as 'profile.png' alongside index.html in this repo.
